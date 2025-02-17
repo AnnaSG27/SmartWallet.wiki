@@ -21,7 +21,7 @@
 ***
 
 ##  Introduction
-### `1.1` Purpose
+### Purpose
 SmartWallet is a financial management platform designed to help users track their savings, set financial goals, compare banking options, and analyze expenses. With an intuitive and visually appealing interface, SmartWallet aims to improve financial literacy and saving habits among young adults.
 
 ### 1.2 Scope
