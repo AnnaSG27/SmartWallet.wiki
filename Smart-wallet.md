@@ -1,5 +1,4 @@
-Welcome to the **SmartWallet** wiki!🌻
-### Smart Wallet
+### Welcome to the **SmartWallet** wiki!🌻
 
 ***
 
