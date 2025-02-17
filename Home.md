@@ -36,3 +36,11 @@ The platform includes:
 ### 1.3 Product Overview
 #### 1.3.1 Product Perspective
 SmartWallet is designed as a web and mobile application that integrates with financial institutions through Open Banking APIs.
+
+#### 1.3.2 Product Functions
+- **Visual Budgeting Tool** 
+- **Savings Goals** 
+- **Bank Comparison Tool**
+- **Expense Analysis** 
+- **Reminders & Notifications** 
+- **Interactive Educational Content** 
