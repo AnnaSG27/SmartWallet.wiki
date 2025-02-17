@@ -53,3 +53,8 @@ SmartWallet is designed as a web and mobile application that integrates with fin
 #### Limitations
 - Requires internet connectivity.
 - Some features depend on banking API availability.
+
+### Definitions
+- **API**: Application Programming Interface for integrating with banks.
+- **Budgeting Tool**: A feature that helps users visualize income and expenses.
+- **Open Banking**: A financial services model allowing secure third-party access to banking data.
