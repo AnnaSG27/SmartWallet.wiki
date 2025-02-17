@@ -44,3 +44,12 @@ SmartWallet is designed as a web and mobile application that integrates with fin
 - Expense Analysis 
 - Reminders & Notifications 
 - Interactive Educational Content
+
+#### 1.3.3 User Characteristics
+- Young professionals, students, and recent graduates.
+- Users looking to improve financial habits.
+- Individuals interested in comparing banking products.
+
+#### 1.3.4 Limitations
+- Requires internet connectivity.
+- Some features depend on banking API availability.
