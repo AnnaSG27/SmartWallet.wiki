@@ -12,8 +12,8 @@ Our goal is to provide tools that promote financial education and encourage smar
 ***
 # 🌪️ Technologies used
 
-# ♟️Backend
+## ♟️ Backend
 * Django
-# 🎨Frontend
+## 🎨 Frontend
 * HTML
 * CSS
