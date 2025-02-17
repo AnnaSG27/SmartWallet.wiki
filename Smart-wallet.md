@@ -10,7 +10,7 @@ With a friendly and intuitive interface, it allows you to:
 Our goal is to provide tools that promote financial education and encourage smart saving habits among young people and adults.
 
 ***
-## 🌪️Technologies used
+# 🌪️ Technologies used
 
 # ♟️Backend
 * Django
