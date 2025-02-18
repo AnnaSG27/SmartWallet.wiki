@@ -58,3 +58,31 @@ SmartWallet is designed as a web and mobile application that integrates with fin
 - **API**: Application Programming Interface for integrating with banks.
 - **Budgeting Tool**: A feature that helps users visualize income and expenses.
 - **Open Banking**: A financial services model allowing secure third-party access to banking data.
+
+***
+## References
+* Django documentation
+
+## Specific Requirements
+
+### External interfaces
+* user interface
+* API integrations
+
+### Functions
+* create, edit, and track savings goals 
+* compare banking options
+* generate finalcial reports.
+
+### Usability Requirements
+* User-friendly, responsive, and accessible interface.
+
+### Performance Requirements
+* Fast response times
+* Scalable architecture to support high user traffic
+
+### Logical Database Requirements
+*
+
+### Desing constraints
+*
