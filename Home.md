@@ -85,4 +85,4 @@ SmartWallet is designed as a web and mobile application that integrates with fin
 *
 
 ### Design Constraints
-*
+* Should be optimized for both web and mobile use.
