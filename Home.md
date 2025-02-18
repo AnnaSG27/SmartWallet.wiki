@@ -84,5 +84,5 @@ SmartWallet is designed as a web and mobile application that integrates with fin
 ### Logical Database Requirements
 *
 
-### Desing constraints
+### Design Constraints
 *
