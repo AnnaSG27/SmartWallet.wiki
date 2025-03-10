@@ -1,6 +1,6 @@
 # Table of Contents
 ## 1.  Architecture & Data
-   1. [Architecture](#architecture)  
+   1. [Architecture & Data](#architecture-&-Data)  
    1.1 [Deployment Diagram](#deployment-diagram)  
    1.2 [Component Diagram](#component-Diagram)  
    1.3 [Data Model](#data-model)
