@@ -1,3 +1,2 @@
 # Table of Contents
-## Architecture & Data
-### 
+## 1. Architecture & Data
