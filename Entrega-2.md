@@ -16,3 +16,8 @@
 
 ***
 ## Architecture & Data
+### Deployment Diagram
+![image](https://github.com/user-attachments/assets/ab9bc2c0-4355-4413-918a-a26a040f48a2)
+### Component Diagram
+![image](https://github.com/user-attachments/assets/75fd8a9b-6a55-4193-acff-da602fc1ad1a)
+### Data Model
