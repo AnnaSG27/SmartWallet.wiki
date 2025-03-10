@@ -21,3 +21,10 @@
 ### Component Diagram
 ![image](https://github.com/user-attachments/assets/75fd8a9b-6a55-4193-acff-da602fc1ad1a)
 ### Data Model
+
+## Mockups
+![image](https://github.com/user-attachments/assets/f19c4ad6-bd55-47e6-b70c-13ce779cb4c6)
+
+
+## Video
+https://youtu.be/58q6zc32bZ0
