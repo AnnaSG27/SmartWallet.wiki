@@ -28,6 +28,8 @@
 ![image](https://github.com/user-attachments/assets/f19c4ad6-bd55-47e6-b70c-13ce779cb4c6)
 ![image](https://github.com/user-attachments/assets/acb875a6-f3ae-49e0-bf3a-0349b39c5b2f)
 
+## Readme file
+https://github.com/AnnaSG27/SmartWallet/blob/main/README.md
 
 ## Video
 https://youtu.be/58q6zc32bZ0
