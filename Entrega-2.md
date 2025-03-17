@@ -11,7 +11,7 @@
 ## 4. Video
    4. [Video](#video)
 ## 5. Project Management
-   5. [Project Managment](#project-managment)
+   5. [Project Management](#project-management)
 
 
 ***
@@ -58,4 +58,32 @@ The data model diagram presents several interrelated entities that make up a fin
 https://github.com/AnnaSG27/SmartWallet/blob/main/README.md
 
 ## Video
-https://youtu.be/58q6zc32bZ0
+https://youtu.be/3-siQGd9mK4?si=Myo43PaiJQAKfi3s
+
+## Project Management
+
+### Weekly Meeting Report
+
+1.⁠ ⁠What did you do last week?
+Last week, we worked on several key features, including login, user registration, database connection, synchronization of profile updates, bank comparison, financial education, homepage design, logout functionality, and the profile page, which allows users to edit their information and reset their passwords. Additionally, we focused on completing the scheduled deliverables for the week.
+2.⁠ ⁠What are you going to do this week?
+This week, we will continue refining the features mentioned above and addressing any pending tasks. Our focus remains on ensuring smooth database integration and improving the user experience.
+3.⁠ ⁠Are there any obstacles in the way?
+The main challenges we encountered were related to handling Bootstrap and Django effectively and integrating the application with the database. Specifically, we faced difficulties in displaying and synchronizing data changes properly. However, we are actively working on resolving these issues.
+
+
+### Sprint Retrospective
+
+1.⁠ ⁠What should we continue to do (best practices)?
+We believe that maintaining clear communication and strong teamwork has been essential to our progress. Open discussions and idea-sharing have contributed positively to our workflow.
+2.⁠ ⁠What should we start doing (process improvements)?
+We could improve by increasing the frequency of our meetings and working more collaboratively to enhance productivity and efficiency. However, so far, everything has been progressing well.
+3.⁠ ⁠What should we stop doing (process problems and bottlenecks)?
+At this point, we have not encountered any major bottlenecks that we could not resolve. However, we should invest more time in research to enhance our application further and explore the possibility of developing a mobile version.
+
+
+Requirements with Updated Status, Tasks, and Responsible Individuals
+
+The updated project requirements, task assignments, and responsibilities can be found at the following link:
+
+https://github.com/users/AnnaSG27/projects/1/views/1
