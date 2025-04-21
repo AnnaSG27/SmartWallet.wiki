@@ -50,6 +50,12 @@ No changes were made to this diagram, as the current structure was considered co
 Additional improvements were not necessary at this stage.
 
 
+## Repository
+https://github.com/AnnaSG27/SmartWallet
+
+## Video
+https://youtu.be/3-siQGd9mK4?si=Myo43PaiJQAKfi3s
+
 ## Project Management
 ### Weekly Meetings
 
