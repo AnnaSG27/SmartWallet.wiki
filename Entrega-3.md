@@ -45,7 +45,9 @@
 
 ### Data Model
 ![image](https://github.com/user-attachments/assets/c1bf97f3-a0aa-4364-bdac-a4f574bf4c9d)
+No changes were made to this diagram, as the current structure was considered complete and appropriate for the project needs. It already includes all key entities such as User, SmartWallet, Transactions, Reports, and their relationships, providing a clear and detailed representation of the data model.
 
+Additional improvements were not necessary at this stage.
 
 
 ## Project Management
