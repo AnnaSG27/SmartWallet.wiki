@@ -28,14 +28,14 @@
 ## Architecture & Data
 ### Deployment Diagram
 ![image](https://github.com/user-attachments/assets/a82ee19e-9bf9-41af-b45c-1262ba9176e8)
-# Changes made in this sprint:
+### Changes made in this sprint:
 * Added version information for the technologies used.
 * Specified communication protocols.
 * ⁠Renamed artifacts and components.
 
 ### Component Diagram
 ![image](https://github.com/user-attachments/assets/f60bcb06-89d9-432d-a8a3-af658c3eb82d)
-# Changes made in this sprint:
+### Changes made in this sprint:
 * Components were grouped into layers: Interface, Core, Services, and External.
 * Actors like User and Bank API were added.
 * Component names were changed to more technical/architectural terms (e.g., SmartWalletCore, BankAPIs).
