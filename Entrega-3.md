@@ -43,5 +43,32 @@
 * External services were included (like BankAPIs and EducationalAPIs).
 * The flow was made more hierarchical and structured.
 
+### Data Model
+![image](https://github.com/user-attachments/assets/c1bf97f3-a0aa-4364-bdac-a4f574bf4c9d)
+
+
+
+## Project Management
+### Weekly Meetings
+
+1.⁠ ⁠What did you do last week?
+In recent weeks, we focused on multiple key improvements and new features. We integrated AI functionalities, reorganized the menus for a cleaner and more intuitive layout, and enhanced the design of both the login and registration interfaces. Additionally, we connected our database to the cloud to enable access from any device. We also implemented the "pockets" feature, developed the bank comparison tool, and created the emergency fund calculator.
+2.⁠ ⁠What are you going to do this week?
+This week, we plan to refine the newly integrated features, optimize the UI/UX experience, and ensure stable functionality across all devices. We will also continue resolving any minor bugs and prepare for upcoming testing phases.
+3.⁠ ⁠Are there any obstacles in the way?
+Some challenges include ensuring seamless integration of AI services, managing cloud database access across platforms, and aligning the design improvements with backend logic. We are actively collaborating to troubleshoot these issues as they arise.
+
+### Retrospective
+
+1.⁠ ⁠What went well and should be continued?
+Consistent communication and collaborative work have played a big role in keeping our momentum. Sharing progress regularly and supporting each other with quick feedback has made the development process more fluid and efficient.
+2.⁠ ⁠What can we start doing to improve?
+We could benefit from scheduling more frequent sync-ups and dedicating specific time blocks for paired or group programming. This would help us stay aligned and potentially speed up task completion.
+3.⁠ ⁠What could we stop or change to avoid delays?
+There haven’t been major blockers, but we could definitely allocate more time for researching best practices and exploring innovative tools—especially as we move forward with AI and cloud services. This could also open doors for a future mobile version of the app.
+
+The updated project requirements, task assignments, and responsibilities can be found at the following link:
+https://github.com/users/AnnaSG27/projects/1/views/1
+
 
 
