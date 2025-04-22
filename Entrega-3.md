@@ -72,11 +72,6 @@ https://github.com/user-attachments/assets/01ffcefb-204a-4bf7-8a8b-67a65e7b2893"
 
 
 
-
-
-
-
-
   
 
 
@@ -87,6 +82,10 @@ https://github.com/AnnaSG27/SmartWallet
 https://youtu.be/3-siQGd9mK4?si=Myo43PaiJQAKfi3s
 
 ## Project Management
+
+### Backlog
+https://github.com/users/AnnaSG27/projects/1
+
 ### Weekly Meetings
 
 1.⁠ ⁠What did you do last week?
