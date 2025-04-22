@@ -79,7 +79,7 @@ https://github.com/user-attachments/assets/01ffcefb-204a-4bf7-8a8b-67a65e7b2893"
 https://github.com/AnnaSG27/SmartWallet
 
 ## Video
-https://youtu.be/3-siQGd9mK4?si=Myo43PaiJQAKfi3s
+https://youtu.be/NdwXCI1Rzo0?si=hPnmyfgr7jWLrbj8
 
 ## Project Management
 
